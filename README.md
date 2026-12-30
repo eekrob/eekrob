@@ -1,69 +1,47 @@
 <div align="center">
 
-# eekrob
+# `>>> import eekrob`
 
-<img src="https://media.giphy.com/media/40dEau6bZRO3S/giphy.gif" width="420" alt="Saul Goodman GIF"/>
+**Nikita** · Python enjoyer · Fedora tinkerer
 
-### Python enjoyer
+<a href="https://t.me/termitdsan"><img src="https://img.shields.io/badge/Telegram-@termitdsan-7aa2f7?style=flat-square&logo=telegram&logoColor=white&labelColor=24283b" alt="Telegram @termitdsan"></a>
+<a href="https://discord.gg/CnkpdeyVAk"><img src="https://img.shields.io/badge/Discord-join_server-bb9af7?style=flat-square&logo=discord&logoColor=white&labelColor=24283b" alt="Join my Discord server"></a>
+<a href="https://github.com/eekrob?tab=repositories"><img src="https://img.shields.io/badge/GitHub-repositories-9ece6a?style=flat-square&logo=github&logoColor=white&labelColor=24283b" alt="All repositories"></a>
 
 </div>
 
----
+<br>
 
-## About me
+<img align="right" src="https://media.giphy.com/media/40dEau6bZRO3S/giphy.gif" width="32%" alt="Saul Goodman">
 
-Hi, I am Nikita. My pseudonym/nickname eekrob.
+My first project on GitHub was a [Discord shop bot](https://github.com/eekrob/discord-auto-shop-bot) written in Python. Somewhere along the way I went from automating orders to working on a custom installer for Fedora.
 
-I mostly mess around with Python, Discord stuff and different small ideas that come to mind.
+I still tell myself each new idea is “just a quick script.”
 
-Not a professional, just trying things, breaking them, fixing them and learning from it.
+```python
+>>> quick_script.platforms
+('iOS', 'Android')
+```
 
----
+<br clear="all">
 
-## GitHub stats
+### `~/projects`
+
+| Project | What it does |
+| :--- | :--- |
+| **[eekrDnevnik](https://github.com/eekrob/eekrDnevnik)** | An unofficial Dnevnik.ru app for iOS and Android. Check grades, homework and last-minute schedule changes. |
+| **[eekrCraft](https://github.com/eekrob/eekrCraft)** | A Minecraft launcher for Windows with separate game instances, Modrinth browsing and video backgrounds. |
+| **[MeekroOS](https://github.com/eekrob/MeekroOS)** | My take on Fedora with GNOME. The installer, welcome screen and control center are in developer preview. |
+
+<details>
+<summary><code>~/stats</code> · GitHub stats & activity</summary>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=eekrob&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=eekrob&show_icons=true&theme=tokyonight&hide_border=true" width="54%" alt="GitHub stats for eekrob">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eekrob&layout=compact&theme=tokyonight&hide_border=true" width="41%" alt="Most used languages">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eekrob&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-
-</div>
-
----
-
-## Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=eekrob&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=eekrob&theme=tokyonight&hide_border=true" width="65%" alt="GitHub contribution streak">
 
 </div>
-
----
-
-## Contacts
-
-<div align="center">
-
-<a href="https://github.com/eekrob">
-  <img src="https://img.shields.io/badge/GitHub-eekrob-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://t.me/termitdsan">
-  <img src="https://img.shields.io/badge/Telegram-termitdsan-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="https://discord.gg/CnkpdeyVAk">
-  <img src="https://img.shields.io/badge/Discord-server-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-thanks for visiting
-
-</div>
+</details>
