@@ -29,8 +29,6 @@ I still tell myself each new idea is “just a quick script.”
 
 | Project | What it does |
 | :--- | :--- |
-| **[eekrDnevnik](https://github.com/eekrob/eekrDnevnik)** | An unofficial Dnevnik.ru app for iOS and Android. Check grades, homework and last-minute schedule changes. |
-| **[eekrCraft](https://github.com/eekrob/eekrCraft)** | A Minecraft launcher for Windows with separate game instances, Modrinth browsing and video backgrounds. |
 | **[MeekroOS](https://github.com/eekrob/MeekroOS)** | My take on Fedora with GNOME. The installer, welcome screen and control center are in developer preview. |
 
 <details>
